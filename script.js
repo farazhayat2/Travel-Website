@@ -36,9 +36,6 @@ const swiperHome = new Swiper('.home__swiper', {
       nextEl: '.swiper-button-next',
       prevEl: '.swiper-button-prev',
     },
-
-   s
-  
   });
 
 /*=============== CHANGE BACKGROUND HEADER ===============*/
